@@ -1,0 +1,127 @@
+.widgets {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 268px;
+  flex-shrink: 0;
+  padding: 0 0 16px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ===== Widget Card ===== */
+.widget-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 15px 16px;
+  background: var(--color-bg-white);
+  border: 1px solid var(--color-grey-300);
+  border-radius: var(--radius-sm);
+}
+
+.widget-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.widget-card__title {
+  font-family: var(--font-display);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  letter-spacing: var(--letter-spacing-tight);
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.widget-card__subtitle {
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 16px;
+  letter-spacing: -0.0004px;
+}
+
+/* ===== Stat Columns ===== */
+.stat-columns {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.stat-columns__group {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.stat-columns__divider {
+  width: 1px;
+  background: var(--color-grey-300);
+  align-self: stretch;
+  flex-shrink: 0;
+}
+
+.stat-columns__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  text-align: center;
+}
+
+.stat-columns__value {
+  font-family: var(--font-display);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary-600);
+  line-height: 16px;
+  letter-spacing: -0.0004px;
+}
+
+.stat-columns__label {
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 16px;
+  letter-spacing: -0.0004px;
+}
+
+/* ===== Updates List ===== */
+.updates-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.updates-list__divider {
+  height: 1px;
+  background: var(--color-grey-300);
+  margin: 0 -16px;
+}
+
+.update-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.update-item__text {
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  line-height: 16px;
+  letter-spacing: -0.0004px;
+}
+
+.update-item__time {
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 16px;
+  letter-spacing: -0.0004px;
+}

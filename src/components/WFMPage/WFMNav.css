@@ -1,0 +1,20 @@
+/* WFMNav — image icon color filters for PageSidebarNav's primary strip */
+
+/* Default (inactive) icon image: styled to match --color-text-secondary */
+.page-sidebar-nav__primary-item .page-sidebar-nav__primary-icon[src] {
+  filter: brightness(0) saturate(100%) invert(41%) sepia(10%) saturate(500%) hue-rotate(155deg) brightness(95%) contrast(90%);
+  transition: filter 0.15s ease;
+}
+
+/* Active icon image: white */
+.page-sidebar-nav__primary-icon-wrapper.active .page-sidebar-nav__primary-icon[src] {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="dark"] .page-sidebar-nav__primary-item .page-sidebar-nav__primary-icon[src] {
+  filter: brightness(0) saturate(100%) invert(60%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
+}
+
+[data-theme="dark"] .page-sidebar-nav__primary-icon-wrapper.active .page-sidebar-nav__primary-icon[src] {
+  filter: brightness(0) invert(0);
+}
